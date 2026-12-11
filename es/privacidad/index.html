@@ -14,7 +14,7 @@
 <main>
 <p class="voltar"><a href="../">Habiita</a> · <a href="../../privacidade/" hreflang="pt-BR" lang="pt-BR">Português</a> · <a href="../../en/privacy/" hreflang="en" lang="en">English</a></p>
 <h1>Política de Privacidad</h1>
-<p class="data">Vigente desde el 8 de diciembre de 2026</p>
+<p class="data">Vigente desde el [FECHA DE LA 1.0.5]</p>
 
 <p>Esta política explica cómo <strong>Habiita</strong>, app para crear y dar seguimiento a hábitos
 con la mascota Hab, trata tus datos personales. El responsable está en Brasil y sigue la Ley General
@@ -38,12 +38,14 @@ Para cualquier tema de privacidad, incluidas las solicitudes de las secciones 8 
 <tr><td>Zona horaria e idioma del dispositivo</td><td>Tu dispositivo, en cada conexión</td><td>Saber cuándo empieza tu “hoy” (hábitos completados, rachas y metas) y escribirte los correos en tu idioma; y, de forma agregada, las métricas de la sección 2.1</td></tr>
 <tr><td>Suscripción Habiita Premium: estado, país de la cuenta de Apple, moneda y precio pagado</td><td>Apple, a partir de tus compras en el App Store</td><td>Confirmar y mantener los beneficios que compraste; y, de forma agregada, las métricas de la sección 2.1</td></tr>
 <tr><td>Datos técnicos de acceso (dirección IP, hora, tipo de dispositivo)</td><td>Generados automáticamente en cada conexión</td><td>Seguridad y funcionamiento del servicio</td></tr>
+<tr><td>Eventos de uso en la app (aperturas de la app, pasos de la bienvenida vistos, respuesta a la solicitud de notificaciones, pantalla de Premium abierta, inicio y resultado de una compra), con el identificador interno de la cuenta, el modelo del dispositivo, las versiones del sistema y de la app y el idioma</td><td>Generados por el uso de la app</td><td>Entender en qué punto las personas abandonan y mejorar la bienvenida y Premium (sección 2.2)</td></tr>
 </tbody>
 </table>
 <p><strong>Lo que no recopilamos:</strong> ubicación precisa (GPS), contactos, fotos, cámara,
 micrófono, datos de la app Salud (HealthKit), datos de tarjeta ni de pago. La zona horaria y el país
 de la cuenta de Apple solo indican la región aproximada donde estás. No usamos herramientas de
-terceros de publicidad ni de análisis, y no te rastreamos entre apps y sitios de otras empresas.</p>
+publicidad. Para el análisis de uso, solo usamos PostHog, en las condiciones de la sección 2.2. No
+te rastreamos entre apps y sitios de otras empresas.</p>
 <p><strong>Sobre el contenido de los hábitos:</strong> escribes libremente el nombre y la
 descripción de tus hábitos. Evita registrar información de salud que consideres sensible (por
 ejemplo, el nombre de un medicamento o un diagnóstico). Si la registras, solo se usará para mostrarte
@@ -54,6 +56,18 @@ y recordarte el hábito.</p>
 adopción, retención, conversión e ingresos a partir de los datos anteriores. Los informes solo
 muestran totales y promedios, sin el nombre, correo ni identificador de nadie; no se comparten con
 terceros y no publicamos grupos de menos de cinco personas.</p>
+
+<h3>2.2. Análisis de uso (PostHog)</h3>
+<p>Para entender en qué punto las personas abandonan la app y mejorar la bienvenida y Habiita
+Premium, la app envía a PostHog (PostHog, Inc.) los eventos de uso de la tabla anterior.</p>
+<ul>
+<li>Los eventos solo llevan el identificador interno de tu cuenta. Nunca llevan tu nombre, tu correo
+ni lo que escribes en tus hábitos.</li>
+<li>No grabamos la pantalla ni registramos tus toques.</li>
+<li>PostHog usa la dirección IP de la conexión para estimar el país y la ciudad aproximados.</li>
+<li>Los eventos se guardan hasta 1 año y no se usan para publicidad.</li>
+<li>Puedes oponerte a este análisis escribiendo al correo de la sección 1.</li>
+</ul>
 
 <h2>3. Datos que se quedan solo en tu dispositivo</h2>
 <ul>
@@ -69,8 +83,8 @@ título del recordatorio muestra el emoji y el nombre del hábito, también en l
 progreso, recordatorios, zona horaria, idioma y suscripción. Sin estos datos la app no funciona.</li>
 <li><strong>Proteger tu cuenta y el servicio</strong> contra abusos y fallas: datos técnicos de
 acceso.</li>
-<li><strong>Mejorar la app</strong> con las métricas agregadas de la sección 2.1 (finalidad
-secundaria). Puedes oponerte a este uso en cualquier momento, sin perder acceso a la app,
+<li><strong>Mejorar la app</strong> con las métricas agregadas de la sección 2.1 y el análisis de
+uso de la sección 2.2 (finalidad secundaria). Puedes oponerte a este uso en cualquier momento, sin perder acceso a la app,
 escribiendo a <a href="mailto:atendimento.habiita@gmail.com">atendimento.habiita@gmail.com</a>.</li>
 <li><strong>Cumplir obligaciones legales</strong>, cuando la ley exija guardar un dato o
 informarlo a una autoridad.</li>
@@ -87,13 +101,16 @@ Habiita, en Estados Unidos.</li>
 <li><strong>Apple</strong>: inicio de sesión con Apple, compras en el App Store y notificaciones
 del sistema. Los pagos los procesa Apple; nosotros no recibimos los datos de tu tarjeta.</li>
 <li><strong>Google</strong>: inicio de sesión con Google, si eliges esa opción.</li>
+<li><strong>PostHog</strong> (PostHog, Inc.): análisis de uso de la app, en Estados Unidos (sección
+2.2).</li>
 <li><strong>Proveedor de correo electrónico</strong>: envío del enlace para recuperar la
 contraseña.</li>
 <li><strong>Autoridades</strong>: cuando haya una obligación legal o una orden judicial.</li>
 </ul>
 
 <h2>6. Transferencia internacional</h2>
-<p>El responsable está en Brasil, y el servidor y la base de datos están en Estados Unidos. Al usar
+<p>El responsable está en Brasil, y el servidor, la base de datos y el análisis de uso (PostHog)
+están en Estados Unidos. Al usar
 Habiita, tus datos se transfieren a esos países, con las medidas de seguridad descritas en la
 sección 10.</p>
 
@@ -105,13 +122,17 @@ exista</strong>. Archivar un hábito lo quita de la lista, pero mantiene su hist
 <li>Cuando <strong>eliminas la cuenta</strong>, borramos de la base de datos la cuenta y todo lo
 que está ligado a ella: hábitos, hábitos completados, XP, rachas, zona horaria, idioma, compras,
 sesiones y vínculos con Apple y Google.</li>
+<li>Los eventos de uso enviados a PostHog (sección 2.2) se guardan hasta 1 año. Al eliminar la
+cuenta, dejan de estar ligados a cualquier dato tuyo en Habiita y se borran cuando termina ese plazo.
+Si quieres que se borren antes, pídelo al correo de la sección 1.</li>
 <li>Los registros técnicos (logs) del servidor solo contienen identificadores internos, sin
 nombre, correo ni contraseña, y siguen el plazo de conservación del proveedor de alojamiento.</li>
 </ul>
 
 <h2>8. Tus derechos</h2>
 <p>Puedes pedirnos: confirmar si tratamos tus datos, acceder a ellos, corregirlos, eliminarlos,
-oponerte a su uso (incluidas las métricas de la sección 2.1), retirar tu consentimiento, recibirlos
+oponerte a su uso (incluidas las métricas de la sección 2.1 y el análisis de uso de la sección
+2.2), retirar tu consentimiento, recibirlos
 en un formato portable y saber con quién los compartimos.</p>
 <ul>
 <li><strong>Corregir tu nombre:</strong> en la app, en Configuración.</li>
@@ -159,6 +180,8 @@ la autorización y el acompañamiento de sus padres o tutores.</p>
 <h2>12. Cambios en esta política</h2>
 <p>Podemos actualizar esta política cuando la app cambie. La fecha en la parte superior indica la
 versión vigente. Si el cambio es importante, te avisaremos en la app o por correo.</p>
+<p>La versión anterior, vigente desde el 8 de diciembre de 2026, no mencionaba el análisis de uso
+con PostHog (sección 2.2).</p>
 </main>
 </body>
 </html>
